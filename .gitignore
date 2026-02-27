@@ -1,0 +1,18 @@
+# Secrets
+*.keystore
+*.jks
+.env
+
+# Build
+build/
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Dart
+.dart_tool/
+.pub-cache/
